@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portafolio de Esteban Ospina — Desarrollador Web en formación, especializado en aplicaciones web modernas." />
+  <meta name="author" content="Esteban Ospina" />
+  <title>Esteban Ospina — Portafolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Google Fonts: Syne (display) + Outfit (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Outfit:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========================================================
+       HEADER — encabezado con nombre, eslogan e imagen
+  ========================================================= -->
+  <header class="site-header" role="banner">
+
+    <!-- Imagen representativa: avatar/logo SVG inline -->
+    <div class="avatar" aria-label="Logo personal">
+      <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="80" height="80" rx="20" fill="#0f1117"/>
+        <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle"
+              font-family="Syne, serif" font-weight="800" font-size="32" fill="#64ffda">EO</text>
+      </svg>
+    </div>
+
+    <div class="header-text">
+      <h1 class="header-name">Esteban Ospina</h1>
+      <!-- Eslogan con tipografía diferenciada -->
+      <p class="header-slogan">Construyo interfaces que tienen algo que decir.</p>
+      <!-- Badges de tecnologías -->
+      <div class="header-tags" aria-label="Tecnologías principales">
+        <span class="tag">HTML5</span>
+        <span class="tag">CSS3</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">DAW · Madrid</span>
+      </div>
+    </div>
+
+    <!-- Indicador de scroll -->
+    <div class="scroll-hint" aria-hidden="true">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+  </header>
+
+  <!-- ========================================================
+       NAVEGACIÓN
+  ========================================================= -->
+  <nav class="main-nav" aria-label="Navegación principal">
+    <ul role="list">
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========================================================
+       SECCIÓN PROYECTOS
+  ========================================================= -->
+  <main id="main-content" role="main">
+
+    <section class="section-projects" id="proyectos" aria-labelledby="projects-title">
+
+      <div class="section-header">
+        <span class="section-label">01 — Proyectos</span>
+        <h2 class="section-title" id="projects-title">Lo que he construido</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <!-- Proyecto 1 -->
+        <article class="project-card" aria-label="Proyecto: THREAD Store">
+          <div class="project-number" aria-hidden="true">01</div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3 class="project-title">THREAD Store</h3>
+              <span class="project-type">E-commerce</span>
+            </div>
+            <p class="project-desc">
+              Maquetación completa de una tienda de ropa online. Implementa rejilla de
+              12 columnas, Flexbox para la galería de productos, carrito lateral con
+              posicionamiento fijo y modal de vista rápida controlado con z-index.
+            </p>
+            <ul class="project-tech" aria-label="Tecnologías usadas">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>Flexbox</li>
+              <li>CSS Grid</li>
+            </ul>
+          </div>
+          <a href="#" class="project-link" aria-label="Ver proyecto THREAD Store">
+            Ver proyecto
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </article>
+
+        <!-- Proyecto 2 -->
+        <article class="project-card" aria-label="Proyecto: DevTracker">
+          <div class="project-number" aria-hidden="true">02</div>
+          <div class="project-body">
+            <div class="project-top">
+              <h3 class="project-title">DevTracker</h3>
+              <span class="project-type">Dashboard</span>
+            </div>
+            <p class="project-desc">
+              Panel de control para seguimiento de tareas y bugs en proyectos de
+              desarrollo. Incluye sistema de filtrado por estado, gráficas de
+              progreso y gestión de sprints con interfaz drag-and-drop.
+            </p>
+            <ul class="project-tech" aria-label="Tecnologías usadas">
+              <li>HTML5</li>
+              <li>CSS3</li>
+              <li>JavaScript</li>
+              <li>LocalStorage</li>
+              <li>SVG</li>
+            </ul>
+          </div>
+          <a href="#" class="project-link" aria-label="Ver proyecto DevTracker">
+            Ver proyecto
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
+                 stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="5" y1="12" x2="19" y2="12"/>
+              <polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </article>
+
+      </div><!-- /.projects-grid -->
+
+    </section>
+
+    <!-- ========================================================
+         SECCIÓN CONTACTO — formulario estilizado
+    ========================================================= -->
+    <section class="section-contact" id="contacto" aria-labelledby="contact-title">
+
+      <div class="section-header">
+        <span class="section-label">02 — Contacto</span>
+        <h2 class="section-title" id="contact-title">Hablemos</h2>
+        <p class="section-sub">¿Tienes un proyecto en mente? Escríbeme y lo vemos juntos.</p>
+      </div>
+
+      <form class="contact-form" onsubmit="return false;" aria-label="Formulario de contacto" novalidate>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nombre">Nombre</label>
+            <input
+              type="text"
+              id="nombre"
+              name="nombre"
+              placeholder="Tu nombre"
+              autocomplete="name"
+              required
+              aria-required="true"
+            />
+          </div>
+          <div class="form-group">
+            <label for="correo">Correo electrónico</label>
+            <input
+              type="email"
+              id="correo"
+              name="correo"
+              placeholder="tu@email.com"
+              autocomplete="email"
+              required
+              aria-required="true"
+            />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="mensaje">Mensaje</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            rows="6"
+            placeholder="Cuéntame en qué puedo ayudarte..."
+            required
+            aria-required="true"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit">
+          Enviar mensaje
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
+               stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- ========================================================
+       FOOTER
+  ========================================================= -->
+  <footer class="site-footer" role="contentinfo">
+    <p>© 2025 Esteban Ospina · DAW · Diseño de Interfaces Web</p>
+    <p class="footer-note">Hecho con HTML5 &amp; CSS3 puro</p>
+  </footer>
+
+</body>
+</html>
